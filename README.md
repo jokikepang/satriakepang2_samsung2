@@ -1,0 +1,1 @@
+# satriakepang2_samsung2
